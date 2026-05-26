@@ -1,0 +1,16 @@
+sentence-transformers
+faiss-cpu
+openai
+anthropic
+groq
+ragas
+datasets
+streamlit
+streamlit-chat
+python-dotenv
+pandas
+tqdm
+colorama
+pyngrok
+numpy
+matplotlib
